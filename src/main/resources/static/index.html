@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GREEN-API Tester</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="page">
+    <section class="controls">
+        <input id="idInstance" type="text" placeholder="idInstance" autocomplete="off">
+        <input id="apiTokenInstance" type="text" placeholder="ApiTokenInstance" autocomplete="off">
+
+        <button id="getSettingsButton" type="button">getSettings</button>
+        <button id="getStateInstanceButton" type="button">getStateInstance</button>
+
+        <div class="block">
+            <input id="messagePhone" type="text" placeholder="77771234567" autocomplete="off">
+            <textarea id="messageText" placeholder="Hello World!" rows="4"></textarea>
+            <button id="sendMessageButton" type="button">sendMessage</button>
+        </div>
+
+        <div class="block">
+            <input id="filePhone" type="text" placeholder="77771234567" autocomplete="off">
+            <input id="fileUrl" type="text" placeholder="https://site.com" autocomplete="off">
+            <button id="sendFileByUrlButton" type="button">sendFileByUrl</button>
+        </div>
+    </section>
+
+    <section class="response">
+        <h2>Ответ:</h2>
+        <textarea id="responseOutput" readonly></textarea>
+    </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
